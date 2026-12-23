@@ -15,6 +15,7 @@
   "supportUrl": "https://clicloud.app/support",
   "privacyPolicyUrl": "https://clicloud.app/privacy",
   "termsOfServiceUrl": "https://clicloud.app/terms",
+  "icon": "./assets/icon.png",
   "keywords": [
     "deploy",
     "hosting",
